@@ -53,6 +53,10 @@
       --code-literal-ink: #6e00b3;
       --code-literal-bg: #f5ecff;
       --avatar-bg: #ffffff;
+      --warn-bg: #fff8db;
+      --warn-line: #f2dc8c;
+      --warn-ink: #6b4f00;
+      --warn-icon: #a87a00;
     }
 
     [data-theme="dark"] {
@@ -73,6 +77,10 @@
       --code-literal-ink: #d49eff;
       --code-literal-bg: rgba(194, 105, 255, 0.14);
       --avatar-bg: #ffffff;
+      --warn-bg: rgba(250, 204, 21, 0.08);
+      --warn-line: rgba(250, 204, 21, 0.26);
+      --warn-ink: #fde68a;
+      --warn-icon: #facc15;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1484,6 +1492,32 @@
     }
     .skip-guard strong { color: var(--ink); }
     .skip-guard em { color: var(--accent); font-style: normal; font-weight: 500; }
+
+    /* ───── Policy callout (work together section) ───── */
+    .policy-callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      padding: 16px 20px;
+      border-radius: 12px;
+      margin: 0 0 56px;
+      max-width: 920px;
+      color: var(--ink-soft);
+      font-size: 15.5px;
+      line-height: 1.6;
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+    .policy-callout-icon {
+      flex: none;
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      color: var(--warn-icon);
+    }
+    .policy-callout p { margin: 0; max-width: none; }
+    .policy-callout strong { color: var(--warn-ink); }
 
     /* ───── Step celebration (end of section 1) ───── */
     .step-celebration {
@@ -2901,6 +2935,11 @@
   <div class="section-label">Work Together</div>
   <h2>Collaborate with your team<span class="punct">.</span></h2>
   <p class="section-intro">Want a small team to build the same wiki together? Use <strong>GitHub Desktop</strong> as the syncing layer. No terminal, no coding.</p>
+
+  <div class="policy-callout" role="note" aria-label="Data privacy and company policy">
+    <svg class="policy-callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+    <p><strong>Check your company's policy first.</strong> Publishing uploads the whole wiki, <code class="folder">raw/</code> included, to GitHub. Use GitHub only if your IT and data-privacy policies allow it, with the account type they require. Keep the repo private and leave out client, personal and confidential data.</p>
+  </div>
 
   <div class="label-eyebrow">What You'll Need (per person)</div>
   <ul style="color: var(--ink-soft); padding-left: 22px; max-width: none; margin-bottom: 8px;">
