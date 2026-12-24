@@ -4,6 +4,10 @@ A simple, step-by-step guide to setting up your own AI-powered knowledge base us
 
 No terminal. No coding. Just the Claude Code desktop app.
 
+<a href="https://davron-design.github.io/wiki-generator/explainer.html"><img src="explainer/wiki-generator.svg" width="480" height="384" alt="A board of tiles whose roads join up. A ball has rolled along the violet road to the one tile that has risen up: the answer. One note still lies in the tray in front."></a>
+
+*Loose files in, a wiki you can ask. [Play it step by step](https://davron-design.github.io/wiki-generator/explainer.html).*
+
 ---
 
 ## What You'll Need
